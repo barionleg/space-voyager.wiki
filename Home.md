@@ -4,6 +4,9 @@ on gh-pages branch
 
 https://barionleg.github.io/space-voyager/index.html
 
+https://barionleg.github.io/space-voyager/index2.html
+
+<img width="930" height="476" alt="image" src="https://github.com/user-attachments/assets/9cb5190c-957f-4707-a919-2e893074b7d1" />
 
 
 master:
