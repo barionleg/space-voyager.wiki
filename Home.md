@@ -1,6 +1,16 @@
 [Welcome to the space-voyager wiki!](https://github.com/barionleg/space-voyager/wiki/Home)
 
+on gh-pages branch
+
+https://barionleg.github.io/space-voyager/index.html
+
+
+
+master:
+
 https://barionleg.github.io/space-voyager/public/index.html
+
+
 
 
 https://space-voyager.netlify.app/
